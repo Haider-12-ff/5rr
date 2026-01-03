@@ -1,0 +1,7 @@
+{
+  "name": "محاضرة ذكية - Smart Lecture Assistant",
+  "description": "An interactive, Arabic-focused educational platform that transforms lecture materials into engaging, 3D-styled learning experiences using AI-driven analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
